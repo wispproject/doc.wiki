@@ -13,4 +13,4 @@ There are 3 kinds of membership levels:
 
 1. Owner: Owners have write access to _everything_. They can delete the entire organization, administrate teams, delete stuff, and have write access to all repositories. They are also the only people who can invite new members into the organization.
 2. Member: Organization members are grouped into teams with different permissions.
-3. Outside collaborator: These are people who are not part of the project team, but can be given access to specific repositories individually to allow them to contribute.
+3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
