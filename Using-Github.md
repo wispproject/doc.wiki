@@ -15,3 +15,9 @@ There are 4 kinds of membership levels:
 2. Member: Organization members are grouped into teams with different permissions.
 3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
 4. "Plebs": Just kidding ;) _Every_ Github user can create new "issues". Issues are like tickets that indicate that something specific should be done. For example you can use it to make specific suggestions or report errors. There are separate issue trackers for the documentation, website and the wallet. Tickets can be taken care of by members that have access to the respective repository.
+
+## Security
+
+It is recommended for all members of the Wisp organization to enable two-factor authentication (2FA). For more information, see https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/
+
+There is also an option to _require_ this for any user who wants to become a member. This is currently disabled.
