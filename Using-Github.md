@@ -9,7 +9,7 @@ We are currently trying to use Github for project organization. This is a short 
 
 ## Membership levels
 
-There are 3 kinds of membership levels:
+There are 4 kinds of membership levels:
 
 1. Owner: Owners have write access to _everything_. They can delete the entire organization, administrate teams, delete stuff, and have write access to all repositories. They are also the only people who can invite new members into the organization.
 2. Member: Organization members are grouped into teams with different permissions.
