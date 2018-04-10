@@ -5,7 +5,7 @@ We are currently trying to use Github for project organization. This is a short 
 1. Organization: The current organization name is "wispproject". An organization is a container for repositories.
 2. Repository: A repository can be seen as a sub-project inside the organization. Each repository has its own code tree, its own wiki, issue tracker and its own project boards. Repositories for Wisp will be the core code, website, and the 'doc' repository which contains all remaining documentation.
 3. Teams: Access to different repositories is managed via teams. For example, only core developers can change the core code, and every member can extend the documentation.
-4. A "Project" is a project board for managing tasks. For more info, see: https://help.github.com/articles/about-project-boards/ . Each repository can have its own project boards, but there can also be organization-wide project boards that cover all repositories.
+4. A "Project" is a project board for managing open issues. For more info, see: https://help.github.com/articles/about-project-boards/ . Each repository can have its own project boards, but there can also be organization-wide project boards that cover all repositories. Note that moving an issue between different columns in a board is displayed in the respective issue, every time, so moving issues between columns should be done carefully ;)
 
 ## Membership levels
 
