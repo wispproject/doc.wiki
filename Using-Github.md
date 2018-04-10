@@ -14,3 +14,4 @@ There are 3 kinds of membership levels:
 1. Owner: Owners have write access to _everything_. They can delete the entire organization, administrate teams, delete stuff, and have write access to all repositories. They are also the only people who can invite new members into the organization.
 2. Member: Organization members are grouped into teams with different permissions.
 3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
+4. "Plebs": Just kidding ;) Everybody can create new "issues". Issues are like tickets that indicate that something specific should be done. For example you can use it to make specific suggestions or report errors. There are separate issue trackers for the documentation, website and the wallet.
