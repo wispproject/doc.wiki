@@ -18,6 +18,12 @@ There are 4 kinds of membership levels:
 3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
 4. "Plebs": Just kidding ;) _Every_ Github user can create new "issues" to contribute to the project by reporting errors and pointing out things that should be done. For simple suggestions or general discussion, please use the Discord.
 
+## Proposals
+
+If you want to make a non-technical proposal regarding the project organization or to report an error in the documentation, please use the 'doc' issue tracker: https://github.com/wispproject/doc/issues
+
+Repositories for the wallet and website will be created in the future, where you will then be able to make specific change requests or proposals or report bugs.
+
 ## Security
 
 It is recommended for all members of the Wisp organization to enable two-factor authentication (2FA). For more information, see https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/
