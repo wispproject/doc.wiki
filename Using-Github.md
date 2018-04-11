@@ -25,6 +25,4 @@ Repositories for the wallet and website will be created in the future, where you
 
 ## Security
 
-It is recommended for all members of the Wisp organization to enable two-factor authentication (2FA). For more information, see https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/
-
-There is also an option to _require_ this for any user who wants to become a member. This is currently disabled.
+For all project members, two-factor authentication (2FA) is required. For more information, see https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/
