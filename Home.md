@@ -12,6 +12,10 @@ Currently, Wisp is just a Discord group (invite link below). There has been no b
 
 We are currently in the process of figuring out how to continue from here, everybody is welcome to contribute! Wisp is here to stay, and we will not stop until Wisp is the most advanced and most user-friendly anonymous cryptocurrency available!
 
+# Github
+
+Please go to https://github.com/wispproject/doc/wiki/Using-Github
+
 # How to get Wisp
 
 * Wallet download: https://github.com/XSPECOfficial/spectre/releases
