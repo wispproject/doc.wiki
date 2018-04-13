@@ -24,6 +24,13 @@ If you want to make a non-technical proposal regarding the project organization 
 
 Repositories for the wallet and website will be created in the future, where you will then be able to make specific change requests or proposals or report bugs.
 
+## Desktop clients
+
+If you find the website interface of Github clumsy too use (especially for moving/renaming files in the 'graphics' repository), you can check out one of these desktop clients that should make the job easier for you:
+
+* Windows / Mac: https://desktop.github.com/
+* Linux: See https://www.tecmint.com/best-gui-git-clients-git-repository-viewers-for-linux/
+
 ## Security
 
 Setting up two-factor authentication (2FA) is required in order to become a member of the Wispproject organization. For more information, see https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/
