@@ -8,6 +8,7 @@ We are currently trying to use Github for project organization. This is a short 
 4. Wiki: You are currently looking at it! There is a list of pages in this wiki on the right side.
 5. Issues: Issues are like tickets that indicate that something specific should be done. For example you can use it to make specific suggestions or report errors. There are separate issue trackers for the documentation, website and the wallet. Tickets can be taken care of by members that have access to the respective repository.
 6. Pull requests: _Every_ Github user can propose a change by forking the repository, changing something on his copy of it, and request a merge (a pull request) to the original source. Pull requests can be accepted by all members that have write access to the respective repository.
+7. Branches are mainly used for code development, to keep track of different versions of the same document. For file management (graphics, documentation) please use the 'Master' branch.
 
 ## Membership levels
 
