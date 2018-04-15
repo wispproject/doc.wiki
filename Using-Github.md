@@ -30,7 +30,7 @@ Repositories for the wallet and website will be created in the future, where you
 If you find the website interface of Github clumsy too use (especially for moving/renaming files in the 'graphics' repository), you can check out one of these desktop clients that should make the job easier for you:
 
 * Windows / Mac: https://desktop.github.com/
-* Linux: https://git-scm.com/download/gui/linux
+* Linux: See https://git-scm.com/download/gui/linux, we would maybe suggest trying 'gitg'.
 
 ## Security
 
