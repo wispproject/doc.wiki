@@ -29,7 +29,7 @@ The only binary file formats uploaded to the repository should be pictures (jpg,
 
 ## Wiki vs. Repository
 
-There are two places you can put text here, one is the Wiki (this one), and the other place is the repository (called "Code" in Github lingo). The Wiki can only contain articles written in Markdown, whereas the repository can contain arbitrary files. However, when you put a Markdown file into the repository, it will be displayed by Github automatically! That means that the repository can be used if you want to organize the text files into subfolders - a feature currently not offered by the Wiki.
+There are two places you can put text here, one is the Wiki (this one), and the other place is the repository (called "Code" in Github lingo). The Wiki can only contain articles written in Markdown, whereas the repository can contain arbitrary files. However, when you put a Markdown file into the repository, it will be displayed by Github automatically! That means that the repository can be used if you want to organize the text files into subfolders, or mix them with other files.
 
 Whether you put your text into the Wiki or into the repository is up to you. The Wiki is like a central source of information, the repository is more like a store of large amounts of data. If you want your text to be seen by everyone, put it into the Wiki - if not, rather store it in the repository instead.
 
