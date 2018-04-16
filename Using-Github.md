@@ -15,7 +15,7 @@ We are currently trying to use Github for project organization. This is a short 
 There are 4 kinds of membership levels:
 
 1. Owner: Owners have write access to _everything_. They can delete the entire organization, administrate teams, delete stuff, and have write access to all repositories. They are also the only people who can invite new members into the organization. Since this is a security-critical role, only a few highly trusted members with high security standards should have this role.
-2. Member: Organization members are grouped into teams with different permissions.
+2. Member: Organization members are grouped into teams with different permissions. If you have write permissions to a repository, you can make changes directly, without having to make a pull request. You can also review/accept pull requests of non-members.
 3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
 4. _Every_ Github user can create new "issues" to contribute to the project by reporting errors and pointing out things that should be done. For simple suggestions or general discussion, please use the Discord.
 
