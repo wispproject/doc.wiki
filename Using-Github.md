@@ -19,6 +19,12 @@ There are 4 kinds of membership levels:
 3. Collaborator: Collaborators can be given access to specific repositories without requiring them to be in a team. Members of teams that have the "Admin" permission for a repository can invite external collaborators.
 4. _Every_ Github user can create new "issues" to contribute to the project by reporting errors and pointing out things that should be done. For simple suggestions or general discussion, please use the Discord.
 
+## File formats
+
+Github works best if you use clear-text file formats, like TXT files, Markdown (like used in the Wiki), LaTeX etc.. Please avoid uploading Word documents, but try to copy the text and make a Markdown file from it.
+
+The Markdown syntax is really simple, here is a short introduction that explains everything you need: https://guides.github.com/features/mastering-markdown/
+
 ## Proposals
 
 If you want to make a non-technical proposal regarding the project organization or to report an error in the documentation, please use the 'doc' issue tracker: https://github.com/wispproject/doc/issues
