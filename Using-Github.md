@@ -25,6 +25,8 @@ Github works best if you use clear-text file formats, like TXT files, Markdown (
 
 The Markdown syntax is really simple, here is a short introduction that explains everything you need: https://guides.github.com/features/mastering-markdown/
 
+The only binary file formats uploaded to the repository should be pictures (jpg, png, ...).
+
 ## Proposals
 
 If you want to make a non-technical proposal regarding the project organization or to report an error in the documentation, please use the 'doc' issue tracker: https://github.com/wispproject/doc/issues
