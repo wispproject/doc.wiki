@@ -46,7 +46,7 @@ If you find the website interface of Github clumsy too use (especially for movin
 * Windows / Mac: https://desktop.github.com/
 * Linux: See https://git-scm.com/download/gui/linux, we would maybe suggest trying 'gitg'.
 
-To use these desktop clients, you will need to set up a "personal access token": https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/
+To use these desktop clients, you will need to set up a "personal access token": https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/ For the scope, select only "public_repo".
 
 ## Security
 
