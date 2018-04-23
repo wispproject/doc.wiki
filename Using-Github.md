@@ -1,4 +1,4 @@
-We are currently trying to use Github for project organization. This is a short overview over the different features offered here. For a more rigorous introduction into general Github usage, please go to https://guides.github.com/
+We are currently trying to use Github for project organization. This is a short overview over the different features offered here. For a more rigorous introduction to general Github usage, please go to https://guides.github.com/
 
 ## Features
 
