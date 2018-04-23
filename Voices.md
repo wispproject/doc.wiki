@@ -2,4 +2,4 @@ This is a place where known contributors (i.e. people with write access to this 
 
 ### Example Nickname
 
-Example quote. Wisp is awesome!
+_Example quote. Wisp is awesome!_
