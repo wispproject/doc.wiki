@@ -27,3 +27,4 @@ Since Wisp is still running on the same chain as Spectrecoin, and since we also 
 
 * Discord: https://discordapp.com/invite/2YUewTX
 * PRE-ANN on Bitcointalk: https://bitcointalk.org/index.php?topic=3371587.0
+* Introduction to Bisq: https://docs.bisq.network/intro.html
