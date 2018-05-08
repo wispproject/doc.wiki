@@ -1,6 +1,6 @@
 # Roadmap
 
-This is a collection of future tasks and challenges. Beware that these points might be subject to change!
+This is a (rather abstract) collection of future tasks and challenges. Beware that these points might be subject to change! For specific tasks, please use the Issue tracker of the respective repository.
 
 ### Sorted tasks
 
