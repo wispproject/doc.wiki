@@ -6,7 +6,7 @@
 
 ### How can I participate in the fork?
 
-You will need to have your coins in your **local wallet** at the time of the fork. Then you can later import your Spectrecoin address into the Wisp wallet whenever you want. The balance will be the same balance that you had at the time of the fork. XSPEC that is on an exchange will NOT be accounted as a Wisp balance (unless the exchange supports the fork, which is highly unlikely).
+You will need to have your coins in your **local wallet** at the time of the fork. Then you can later import your Spectrecoin address into the Wisp wallet whenever you want. The balance will be the same balance that you had at the time of the fork. XSPEC that is on an exchange will NOT be accounted as a Wisp balance (unless the exchange supports the fork, which is extremely unlikely).
 
 ## Stealth staking
 
