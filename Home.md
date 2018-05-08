@@ -9,16 +9,22 @@ Please refer to the PRE-ANN: https://bitcointalk.org/index.php?topic=3371587.0
 * There has been a pre-announcement of Wisp on Bitcointalk.
 * The fork is currently being implemented on https://github.com/wispproject/wallet. When that code is finished and has been tested, we will set and announce an official fork date. We welcome any contributors to review the code and suggest changes / make pull requests!
 
-# Github
+# How to start using Wisp
 
-Please go to https://github.com/wispproject/doc/wiki/Using-Github
+Since Wisp is still running on the same chain as Spectrecoin and the Wisp wallet is still being developed, you can simply buy SpectreCoin (XSPEC) for now and transfer them to your SpectreCoin wallet. When the chain forks, you will have your balance on both chains, Spectrecoin and Wisp.
 
-# How to get Wisp
-
-* Wallet download: https://github.com/XSPECOfficial/spectre/releases
+* Wallet download: https://spectreproject.io/wallets/index.html
 * Exchanges: https://coinmarketcap.com/currencies/spectrecoin/#markets
 
-Since Wisp is still running on the same chain as Spectrecoin, and since we also don't have our own wallet yet, you can simply buy SpectreCoin (XSPEC) and transfer them to your SpectreCoin wallet. You will be able to use these XSPEC coins to claim the same amount of Wisp later.
+# Contributing
+
+Wisp is an open community project that consists of volunteer contributors. If you would like to join, please visit our Discord (link below). All development is happening here on Github:
+
+* Wallet development: https://github.com/wispproject/wallet
+  * See https://github.com/wispproject/wallet/issues for a list of open tasks!
+* Website development: https://github.com/wispproject/website
+
+Pull requests will be reviewed and merged by an existing contributor. Individuals who are making high-quality contributions on a regular basis will receive the "Contributor" status on Discord. Additionally, push access to Github may be given on an individual basis.
 
 # Links
 
