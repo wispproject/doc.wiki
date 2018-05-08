@@ -8,6 +8,7 @@ Please refer to the PRE-ANN: https://bitcointalk.org/index.php?topic=3371587.0
 
 * There has been a pre-announcement of Wisp on Bitcointalk.
 * The fork is currently being implemented on https://github.com/wispproject/wallet. When that code is finished and has been tested, we will set and announce an official fork date. We welcome any contributors to review the code and suggest changes / make pull requests!
+* For a more detailed roadmap, see https://github.com/wispproject/doc/wiki/Roadmap
 
 # How to start using Wisp
 
