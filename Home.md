@@ -24,7 +24,7 @@ Wisp is an open community project that consists of volunteer contributors. If yo
 * Wallet development: https://github.com/wispproject/wallet/issues
 * Website development: https://github.com/wispproject/wispproject.github.io/issues
 * Graphics: https://github.com/wispproject/graphics/issues
-* Everything else (Organisation, marketing, other coding tasks): https://github.com/wispproject/doc/issues
+* Everything else (Organization, marketing, other coding tasks): https://github.com/wispproject/doc/issues
 
 The 'doc' repository has a special role since the doc issue tracker does not only contain tasks regarding the documentation, but ANY task that does not apply to one of the other 3 repositories (wallet, website, graphics), for example marketing tasks, coding tasks for getting listed on decentralized exchanges etc..
 
