@@ -19,14 +19,14 @@ Since Wisp is still running on the same chain as Spectrecoin and the Wisp wallet
 
 # Contributing
 
-Wisp is an open community project that consists of volunteer contributors. If you would like to join, please visit our Discord (link below). All development is happening here on Github:
+Wisp is an open community project that consists of volunteer contributors. If you would like to join, please visit our Discord (link below). All development is happening here on Github. Each repository has their own issue tracker that lists open tasks that apply to the content of the respective repository:
 
-* Wallet development: https://github.com/wispproject/wallet
-* Website development: https://github.com/wispproject/website
-* Graphics: https://github.com/wispproject/graphics
-* Documentation: https://github.com/wispproject/doc/wiki
+* Wallet development: https://github.com/wispproject/wallet/issues
+* Website development: https://github.com/wispproject/wispproject.github.io/issues
+* Graphics: https://github.com/wispproject/graphics/issues
+* Everything else (Organisation, marketing, other coding tasks): https://github.com/wispproject/doc/issues
 
-Each repository has their own issue tracker that lists open tasks that apply to the content of the respective repository. Click on "Issues" in the respective repository to see the list. The 'doc' repository has a special position since the doc issue tracker does not only contain tasks regarding the documentation, but ANY task that does not apply to one of the other 3 repositories (wallet, website, graphics), for example marketing tasks, coding tasks for getting listed on decentralized exchanges etc..
+The 'doc' repository has a special role since the doc issue tracker does not only contain tasks regarding the documentation, but ANY task that does not apply to one of the other 3 repositories (wallet, website, graphics), for example marketing tasks, coding tasks for getting listed on decentralized exchanges etc..
 
 Pull requests will be reviewed and merged by an existing contributor. Individuals who are making high-quality contributions on a regular basis will receive the "Contributor" status on Discord. Additionally, push access to Github may be given on an individual basis.
 
