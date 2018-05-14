@@ -22,8 +22,11 @@ Since Wisp is still running on the same chain as Spectrecoin and the Wisp wallet
 Wisp is an open community project that consists of volunteer contributors. If you would like to join, please visit our Discord (link below). All development is happening here on Github:
 
 * Wallet development: https://github.com/wispproject/wallet
-  * See https://github.com/wispproject/wallet/issues for a list of open tasks!
 * Website development: https://github.com/wispproject/website
+* Graphics: https://github.com/wispproject/graphics
+* Documentation: https://github.com/wispproject/doc/wiki
+
+Each repository has their own issue tracker that lists open tasks that apply to the content of the respective repository. Click on "Issues" in the respective repository to see the list. The 'doc' repository has a special position since the doc issue tracker does not only contain tasks regarding the documentation, but ANY task that does not apply to one of the other 3 repositories (wallet, website, graphics), for example marketing tasks, coding tasks for getting listed on decentralized exchanges etc..
 
 Pull requests will be reviewed and merged by an existing contributor. Individuals who are making high-quality contributions on a regular basis will receive the "Contributor" status on Discord. Additionally, push access to Github may be given on an individual basis.
 
