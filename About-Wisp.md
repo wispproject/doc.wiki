@@ -15,14 +15,12 @@ The Wisp Project is a joint effort of individuals with the goal of developing a 
 
 We aim to build a community of developers and users that share these values and goals, to create an anonymous cryptocurrency "done right".
 
-## Current problems and our solutions
+## What makes Wisp different
 
-There are a number of problems in the current cryptocurrency world. This section will explain what these problems are, in our opinion, and how Wisp is solving them.
+Let's be honest, most cryptocurrencies nowadays exist because it is profitable to start a new cryptocurrency. ICOs, that were just a new and highly suspicious way of funding a project a few years ago, have become the de-facto standard for running crypto projects nowadays. The crypto landscape has become highly commercialized as a result. While this has lead to a professionalization of crypto development and has enabled a lot of innovative work, the incentive to be profitable leads to some undesirable side effects that are directly contradictory to the social and economic change that was originally envisioned by Satoshi Nakamoto! Satoshi's goal was to build a financial system that is less influenced by big players with large financial means, and that gives financial power back to the people.
 
-### Problems of Proof of Work
+In the Wisp community, we realized that a blockchain does depend on a lot more than just development. **A blockchain represents the consensus within a community of people with similar beliefs.** We are trying to implement Satoshi's original vision by creating a self-supporting project that is independent of influencers with large financial means. 
 
-**Problem:** Many of the big cryptocurrencies nowadays are based on PoW (Proof of Work). This includes Bitcoin as well as the most notable privacy-centric coins (Monero, Zcash etc.). Securing a blockchain with PoW is a huge waste of energy, it is unecological and unsustainable.
-
-Furthermore, there is a certain threshold expense required to start mining, i.e. in order to buy mining equipment. In order to make mining profitable, you need to have access to very low-cost electricity, which excludes 90% of people in this world.
-
-**Solution:** Wisp uses Proof of Stake, which has a very low energy consumption. As a result it is more environment-friendly and enables _every_ person who is holding WISP coins to participate in building a consensus on the blockchain. The PoS reward is fixed to 5% of one's balance per year, so the entry barrier for making "mining" Wisp profitable is much lower. This makes the network less centralized and puts more power into the hands of the people.
+* We are using the WISP currency itself to fund development, as opposed to _selling_ the coins in an ICO and funding the development with fiat money.
+* We are not trying to steal money from our users via "forced donations", but rely on the practical incentive of our users to fund development in order to get a better product.
+* We are not trying to list our coin on large exchanges in order to drive the price up, but are focusing on decentralized and anonymous exchanges, as these are a key element towards our goal of building an economy that preserves the privacy of its users.
