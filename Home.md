@@ -2,20 +2,16 @@ Welcome to the Wisp project!
 
 # About Wisp
 
-Please refer to the PRE-ANN: https://bitcointalk.org/index.php?topic=3371587.0
+**Note: The PRE-ANN (https://bitcointalk.org/index.php?topic=3371587.0) is somewhat outdated, please refer to these pages on Github Wiki for the most up-to-date information.**
 
 # Current situation
 
-* There has been a pre-announcement of Wisp on Bitcointalk.
-* The fork is currently being implemented on https://github.com/wispproject/wallet. When that code is finished and has been tested, we will set and announce an official fork date. We welcome any contributors to review the code and suggest changes / make pull requests!
-* For a more detailed roadmap, see https://github.com/wispproject/doc/wiki/Roadmap
+* We figured that instead of making an artificial fork, the Wisp project will maintain an independent Spectrecoin wallet that is fully compatible with the Spectrecoin wallet by the official team. If at some point consensus changes are introduced by either side, and there is a disagreement, this will lead to a hardfork, and our side of the fork will be called "Wisp".
+* Our next goals are to release a stable Spectrecoin wallet that does not have a minimum staking donation, and finishing up the website for our project.
 
-# How to start using Wisp
+# Using Wisp
 
-Since Wisp is still running on the same chain as Spectrecoin and the Wisp wallet is still being developed, you can simply buy SpectreCoin (XSPEC) for now and transfer them to your SpectreCoin wallet. When the chain forks, you will have your balance on both chains, Spectrecoin and Wisp.
-
-* Wallet download: https://spectreproject.io/wallets/index.html
-* Exchanges: https://coinmarketcap.com/currencies/spectrecoin/#markets
+The Wisp wallet for Spectrecoin is currently under development at https://github.com/wispproject/wallet. If you want to help testing, you can download the source code, build it on your system and provide feedback.
 
 # Contributing
 
@@ -34,5 +30,3 @@ Pull requests will be reviewed and merged by an existing contributor. Individual
 
 * Current website draft: http://wispproject.com/
 * Discord: https://discordapp.com/invite/2YUewTX
-* PRE-ANN on Bitcointalk: https://bitcointalk.org/index.php?topic=3371587.0
-* Introduction to Bisq: https://docs.bisq.network/intro.html
