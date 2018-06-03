@@ -7,7 +7,7 @@ Yes and No. There are different meanings of the word "fork" that often get confu
 1. The owner of the old wallet that is generating invalid blocks decides to update his wallet, so that the blocks are being accepted again by the network.
 2. The owner of the old wallet does not want to update his wallet, because he disagrees with the change. In that case he will only connect to other old wallets who also disagree, and continue the blockchain using the old consensus rules.
 
-Both of these two options are called a hardfork, but it will only result in a new currency in the 2nd case. This kind of fork is NOT happening right now, because there is no change in the consensus code in either Spectrecoin or the Wisp wallet. If such a situation would occur in the future, it would lead to a new currency called Wisp.
+Both of these two options are called a hardfork, but it will only result in a new currency in the 2nd case. This kind of fork is NOT happening right now, because there is no change in the consensus code in either Spectrecoin or the Wisp wallet. If such a situation would occur in the future, it could lead to a new currency called Wisp.
 
 There is another kind of "fork" though, which is a so called software fork. It is directly available via Github:
 
