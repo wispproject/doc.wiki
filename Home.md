@@ -4,6 +4,8 @@ Welcome to the Wisp project!
 
 **Note: The PRE-ANN (https://bitcointalk.org/index.php?topic=3371587.0) is somewhat outdated, please refer to these pages on Github Wiki for the most up-to-date information.**
 
+See https://github.com/wispproject/doc/wiki/About-Wisp
+
 # Current situation
 
 * We figured that instead of making an artificial fork, the Wisp project will maintain an independent Spectrecoin wallet that is fully compatible with the Spectrecoin wallet by the official team. If at some point consensus changes are introduced by either side, and there is a disagreement, this will lead to a hardfork, and our side of the fork will be called "Wisp".
