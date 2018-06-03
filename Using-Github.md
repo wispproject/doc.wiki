@@ -37,8 +37,6 @@ Whether you put your text into the Wiki or into the repository is up to you. The
 
 If you want to make a non-technical proposal regarding the project organization or to report an error in the documentation, please use the 'doc' issue tracker: https://github.com/wispproject/doc/issues
 
-Repositories for the wallet and website will be created in the future, where you will then be able to make specific change requests or proposals or report bugs.
-
 ## Desktop clients
 
 If you find the website interface of Github clumsy too use (especially for moving/renaming binary files like images), you can check out one of these desktop clients that should make the job easier for you:
