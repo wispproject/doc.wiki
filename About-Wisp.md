@@ -1,5 +1,3 @@
-# About Wisp
-
 The Wisp Project is an initiative of Spectrecoin (XSPEC) users who disagree with certain developments happening in the [official Spectrecoin client](https://github.com/spectrecoin/spectre). With the return of the original founder Mandica to Spectrecoin, the development process has turned into a top-down development style directed by Mandica, and different ways of enforcing development fees from Spectrecoin users in order to fund development have been discussed. At the Wisp Project, we believe that a cryptocurrency should be controlled by its users and not by a central entity.
 
 For that reason, we have dedicated ourselves to providing an **alternative Spectrecoin wallet** that features an open decision process and does not force its users to provide funding for development, even though we encourage every user to do so in his or her own interest!
