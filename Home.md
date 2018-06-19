@@ -2,8 +2,6 @@ Welcome to the Wisp project!
 
 # About Wisp
 
-**Note: The PRE-ANN (https://bitcointalk.org/index.php?topic=3371587.0) is somewhat outdated, please refer to these pages on Github Wiki for the most up-to-date information.**
-
 See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 # Current situation
