@@ -8,8 +8,7 @@ See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 # Current situation
 
-* We decided that instead of making an artificial fork, the Wisp Project will maintain an independent Spectrecoin wallet that is fully compatible with the [official Spectrecoin client](https://github.com/spectrecoin/spectre). For more information, see https://github.com/wispproject/doc/wiki/About-Wisp.
-* Our next goals are to release a stable Spectrecoin wallet that does not have a minimum staking donation, and finishing up the website for our project.
+* We are currently looking for a Qt developer to make the wallet visually different from Spectrecoin.
 
 # Using Wisp
 
