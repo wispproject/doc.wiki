@@ -2,7 +2,7 @@ This is a collection of future ideas, based on feature requests from users and d
 
 ## Core features
 
-* On-demand stealth token splitting
+* Improved stealth token splitting algorithm
 * Stealth staking
 * Delegated staking
 
