@@ -2,7 +2,7 @@ This is just a collection of more or less random thoughts around the ideas of Wi
 
 # Blockchains and Freedom
 
-The starting point for Wisp was the plan of Spectrecoin to introduce **development fees**. This affects the freedom of Spectrecoin users, because compared to the original protocol (no development fees), a certain part of your staking rewards would be sent to a wallet of the Spectrecoin team. **You don't have a choice** to keep your staking rewards for yourself, which means that theoretically, the value of your holdings would decrease: The inflation would be greater than your income.
+The starting point for Wisp was the plan of Spectrecoin to introduce **development fees** into the protocol. This affects the freedom of Spectrecoin users, because compared to the original protocol (no development fees), a certain part of your staking rewards would be sent to a wallet of the Spectrecoin team. **You don't have a choice** to keep your staking rewards for yourself, which means that theoretically, the value of your holdings would decrease: The inflation would be greater than your income.
 
 Now, what does freedom even mean if what you are "forced" to do is what you would be doing anyway? It would be _rational_ to donate to development in order to increase the value of your holdings. But **freedom means having a choice**, having a choice empowers, taking a choice takes power away. Having a choice would empower you to donate to development depending on what they are doing, and to not donate if you don't like the curse taken. Not having this choice gives the current development team the permission to do whatever they want, and still receive funding for it.
 
