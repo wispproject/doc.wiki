@@ -1,5 +1,3 @@
-# Contributing
-
 ## For users
 
 If you are a user and don't have any programming skills, you can still help: Tell us what could be improved or what is missing! For this, there are several issue trackers here on Github that can be used by any Github user:
