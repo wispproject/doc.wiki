@@ -6,7 +6,7 @@ See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 # Current situation
 
-* We are currently looking for a Qt developer to make the wallet visually different from Spectrecoin.
+* We are currently looking for a Qt/C++ developer to rebrand our fork of the Spectrecoin wallet so that it is independent of Spectrecoin.
 
 # Using Wisp
 
