@@ -29,3 +29,4 @@ Pull requests will be reviewed and merged by an existing contributor. Individual
 
 * Current website draft: http://wispproject.com/
 * Discord: https://discordapp.com/invite/2YUewTX
+* PRE-ANN on Bitcointalk: https://bitcointalk.org/index.php?topic=3371587.0
