@@ -3,7 +3,7 @@
 ### What does it all mean?
 
 * New Spectrecoin = Spectrecoin 2.0
-  * With 17% development fees
+  * With 17% development fee
 * Old Spectrecoin (before 2.0) = Wisp
   * Without development fees
 
