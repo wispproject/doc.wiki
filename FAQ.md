@@ -24,7 +24,7 @@ If you have 1 XSPEC in your wallet before the fork, the same **wallet.dat** will
 
 There are only a few ways you could mess things up in order to NOT get any Wisp during the fork:
 
-* Store your XSPEC balance on an exchange that does not support the fork (ANY Spectrecoin exchange as of now)
+* Store your XSPEC balance on an exchange that does not support Wisp (ANY Spectrecoin exchange as of now)
 * Delete your wallet.dat or lose it in some other way (Hint: make backups)
 * Transfer XSPEC to your wallet _after_ the fork
 
