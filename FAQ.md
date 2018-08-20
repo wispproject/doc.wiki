@@ -7,7 +7,7 @@
 * Old Spectrecoin (before 2.0) = Wisp
   * Without development fees
 
-If you have 1 XSPEC in your wallet.dat before the fork, the same **wallet.dat** will work for the old Spectrecoin (Wisp) and for the new Spectrecoin (Spectrecoin 2.0), so you will have 1 XSPEC and 1 WISP.
+If you have 1 XSPEC in your wallet before the fork, the same **wallet.dat** will work for the old Spectrecoin (Wisp) and for the new Spectrecoin (Spectrecoin 2.0), so you will have 1 XSPEC and 1 WISP.
 
 ### How can I get Wisp?
 
