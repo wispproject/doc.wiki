@@ -14,3 +14,8 @@ If you have 1 XSPEC in your wallet.dat before the fork, the same **wallet.dat** 
 1. Transfer your coins to your **local wallet** (no exchanges) before the fork
 2. Wait until a Wisp wallet gets released
 3. Import your wallet.dat into the Wisp wallet.
+
+### How to use Wisp?
+
+* Option A: Wait until a Wisp wallet gets released
+* Option B: Use an old Spectrecoin wallet (before 2.0)
