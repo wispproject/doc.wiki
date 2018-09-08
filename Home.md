@@ -6,11 +6,8 @@ See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 # Current situation
 
-* We are currently looking for a Qt/C++ developer to rebrand our fork of the Spectrecoin wallet so that it is independent of Spectrecoin.
+* Everything running stable, our next steps are the release of an ANN on Bitcointalk and the release of Windows binaries.
 
-# Using Wisp
-
-The Wisp wallet for Spectrecoin is currently under development at https://github.com/wispproject/wallet. If you want to help testing, you can download the source code, build it on your system and provide feedback.
 
 # Contributing
 
