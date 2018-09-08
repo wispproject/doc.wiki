@@ -1,0 +1,30 @@
+Here is some technical info about Wisp:
+
+| Spec | Value
+| --- | --- |
+| Wallet port | 24106 (testnet 24107)
+| RPC port | 24108 (testnet 24109)
+| Tor port | 9088
+| Windows data directory | C:\Users\Username\AppData\Roaming\Wisp
+| Linux data directory | ~/.wisp
+| macOS data directory | ~/Library/Application Support/Wisp
+| Block time | 1 minute
+| Min age to stake | 288 blocks
+| Min age to spend | 283 blocks
+
+
+## Trivia
+
+The Wisp wallet port number `24106` was found by adding the alphanumerical value of the letters `WISP` in the following way:
+
+```
+23 = W
+ 09 = I
+  19 = S
+   16 = P
+----------
+ 11
+24106
+```
+
+The remaining port numbers are one-step increments of this number.
