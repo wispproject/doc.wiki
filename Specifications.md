@@ -13,6 +13,8 @@ Here is some technical info about Wisp:
 | Min age to spend | 283 blocks
 | Fork block number | 805674 (last common block between Spectrecoin and Wisp)
 
+Spectrecoin whitepaper: https://spectreproject.io/docs/White-Paper-v1.pdf
+
 
 ## Trivia
 
