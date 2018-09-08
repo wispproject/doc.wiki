@@ -6,7 +6,7 @@ See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 # Current situation
 
-* Everything running stable, our next steps are the release of an ANN on Bitcointalk and the release of Windows binaries.
+Everything running stable, our next steps are the release of an ANN on Bitcointalk and the release of Windows binaries.
 
 # Using Wisp
 
