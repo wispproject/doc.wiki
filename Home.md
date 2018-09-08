@@ -8,6 +8,9 @@ See https://github.com/wispproject/doc/wiki/About-Wisp.
 
 * Everything running stable, our next steps are the release of an ANN on Bitcointalk and the release of Windows binaries.
 
+# Using Wisp
+
+You can download the current wallet from https://github.com/wispproject/wallet/
 
 # Contributing
 
