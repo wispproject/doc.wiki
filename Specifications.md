@@ -3,7 +3,7 @@ Here is some technical info about Wisp:
 | Spec | Value
 | --- | --- |
 | Consensus method | POS v3
-| Hashing Algorithm | Scrypt
+| Hashing algorithm | Scrypt
 | Block time | 1 minute
 | Staking reward | 5% p.a.
 | Wallet port | 24106 (testnet 24107)
