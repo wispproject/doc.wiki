@@ -1,31 +1,11 @@
-## Fork
+### How do I claim my Wisp coins?
 
-### What does it all mean?
+If you had XSPEC in your Spectrecoin wallet at the time of the fork (2018-08-21 @ 22:00 GMT), you can use the same wallet.dat to access your Wisp coins. Just copy the wallet.dat file from the Spectrecoin data directory into the Wisp data directory!
 
-* New Spectrecoin = Spectrecoin 2.0
-  * With 17% development fees
-* Old Spectrecoin (before 2.0) = Wisp
-  * Without development fees
+### I have my XSPEC stored on an exchange! How can I get my Wisp coins?
 
-If you have 1 XSPEC in your wallet before the fork, the same **wallet.dat** will work for the old Spectrecoin (Wisp) and for the new Spectrecoin (Spectrecoin 2.0), so you will have 1 XSPEC and 1 WISP.
+Bad luck for you. You should never store your funds on an exchange. The only change to get access to your WISPs is when the exchange you are using decides to list Wisp and transfers the old XSPEC balances. The chances for that to happen are pretty low though.
 
-### How can I get Wisp?
+### How can I buy WISP?
 
-1. Transfer your coins to your **local wallet** (no exchanges) before the fork
-2. Wait until a Wisp wallet gets released
-3. Import your wallet.dat into the Wisp wallet.
-
-### How to use Wisp?
-
-* Option A: Wait until a Wisp wallet gets released
-* Option B: Use an old Spectrecoin wallet (before 2.0)
-
-### How to mess things up? ;)
-
-There are only a few ways you could mess things up in order to NOT get any Wisp during the fork:
-
-* Store your XSPEC balance on an exchange that does not support Wisp (ANY Spectrecoin exchange as of now)
-* Delete your wallet.dat or lose it in some other way (Hint: make backups)
-* Transfer XSPEC to your wallet _after_ the fork
-
-All these cases have in common that you have no access to your private keys at the time of the fork. In that case you will get no Wisp. :( You will have to buy it from an exchange later.
+Wisp is currently not listed on any exchange. You can ask in the Discord if someone would like to sell you some coins OTC (over the counter).
