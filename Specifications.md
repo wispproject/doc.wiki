@@ -2,7 +2,7 @@ Here is some technical info about Wisp:
 
 | Spec | Value
 | --- | --- |
-| Consensus method | POS v3
+| Consensus method | Blackcoin POS v3
 | Hashing algorithm | Scrypt
 | Block time | 1 minute
 | Staking reward | 5% p.a.
