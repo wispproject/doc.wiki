@@ -2,13 +2,16 @@ Here is some technical info about Wisp:
 
 | Spec | Value
 | --- | --- |
+| Consensus method | POS v3
+| Hashing Algorithm | Scrypt
+| Block time | 1 minute
+| Staking reward | 5% p.a.
 | Wallet port | 24106 (testnet 24107)
 | RPC port | 24108 (testnet 24109)
 | Tor port | 9088
 | Windows data directory | C:\Users\Username\AppData\Roaming\Wisp
 | Linux data directory | ~/.wisp
 | macOS data directory | ~/Library/Application Support/Wisp
-| Block time | 1 minute
 | Min age to stake | 288 blocks
 | Min age to spend | 283 blocks
 | Fork block number | 805674 (last common block between Spectrecoin and Wisp)
